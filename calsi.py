@@ -1,0 +1,19 @@
+def add(a,b):
+    return a+b
+def multiply(a,b):
+    return a*b
+def sub(a,b):
+    return a-b
+def div(a,b):
+    return a/b
+def remainder(a,b):
+    return a%b
+def fdiv(a,b):
+    return a//b
+def pow(a,b):
+    return a**b
+def fact(n):
+    if n<=1 :
+        return 1
+    else :
+        return n*fact(n-1)

@@ -1,0 +1,5 @@
+a = ("shinchan","doremon","tom and jerry","smurfs","ninja hatori","shinchan","motu patlu","Kick Buttowski")
+print(a)
+print(a[:4])
+print(a[::-1])
+print(a.count("shinchan"))
